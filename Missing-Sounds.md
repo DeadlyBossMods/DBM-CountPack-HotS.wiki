@@ -1,0 +1,43 @@
+- [ ] Ana
+- [ ] Artanis
+- [ ] Auriel
+- [ ] Azmodan
+- [ ] Cassia
+- [ ] Chen
+- [ ] Cho
+- [ ] Cho'gall
+- [ ] Chromie
+- [ ] Dehaka
+- [ ] Gall
+- [ ] Greymane
+- [ ] Gul'dan
+- [ ] Kael'thas
+- [ ] Kerrigan
+- [ ] Kharazim
+- [ ] Leoric
+- [ ] Li-Ming (Wizard)
+- [ ] Lt. Morales (Medic)
+- [ ] Lunara (Dryad)
+- [ ] Lúcio
+- [ ] Malthael
+- [ ] Medivh
+- [ ] Nova
+- [ ] Probius
+- [ ] Ragnaros
+- [ ] Raynor
+- [ ] Rexxar
+- [ ] Samuro
+- [ ] Stukov
+- [ ] Sylvanas
+- [ ] The Butcher
+- [ ] The Lost Vikings
+- [ ] Thrall
+- [ ] Tracer
+- [ ] Tyrande
+- [ ] Uther
+- [ ] Valeera
+- [ ] Varian
+- [ ] Xul
+- [ ] Zagara
+- [ ] Zarya
+- [ ] Zul'jin
